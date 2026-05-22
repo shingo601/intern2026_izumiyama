@@ -1,0 +1,1 @@
+[{"fix_commit_hash": "9d06d19acea4a7a82bd0c3536f354896483e8367", "repo_name": "wieslawsoltes/Svg.Skia", "bug_lines": [{"file_path": "src/Svg.Model/Services/TransformsService.cs", "line_number": 1}], "inducing_commit_hash": ["9cf3aaf43809c575448f5463ed87cd7b52bec499"]}]

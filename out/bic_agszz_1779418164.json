@@ -1,0 +1,1 @@
+[{"fix_commit_hash": "1d328a34432cb9124f719e38be2e02fa6c856441", "repo_name": "wieslawsoltes/Svg.Skia", "bug_lines": [{"file_path": "tests/Svg.Skia.UnitTests/HitTestTests.cs", "line_number": 1}], "inducing_commit_hash": ["fec23fe9e115b15676cac91d065643af6c62c637"]}]

@@ -1,0 +1,1 @@
+[{"fix_commit_hash": "46a6105bc353ab7b90abe59c352870dd165ffce6", "repo_name": "kubernetes-sigs/blob-csi-driver", "bug_lines": [{"file_path": "pkg/blobfuse-proxy/init.sh", "line_number": 1}], "inducing_commit_hash": ["fd67c9d8c59aa0906a03404acafbf2ed7b11c9fb"]}]

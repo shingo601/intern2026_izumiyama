@@ -1,0 +1,1 @@
+[{"fix_commit_hash": "a5c53d658541ecd1150ca04b0b8405e8c67f29be", "repo_name": "root-gg/plik", "bug_lines": [{"file_path": "server/common/utils.go", "line_number": 1}], "inducing_commit_hash": []}]

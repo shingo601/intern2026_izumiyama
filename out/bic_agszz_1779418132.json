@@ -1,0 +1,1 @@
+[{"fix_commit_hash": "ec8fbeae4e6884e11afc1771d8919b404672f0e5", "repo_name": "Drakonis96/dockerstats", "bug_lines": [{"file_path": "README.md", "line_number": 1}], "inducing_commit_hash": ["11342ba26fdfa47b6517839f196ecdce4009190f"]}]

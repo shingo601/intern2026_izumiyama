@@ -1,0 +1,1 @@
+[{"fix_commit_hash": "8ee8d2337c1b6f1a369965f0db38ad636373e963", "repo_name": "actnwit/RhodoniteTS", "bug_lines": [{"file_path": "src/foundation/system/InputManager.ts", "line_number": 1}], "inducing_commit_hash": ["e958d0ec57a4fb2e720df91ac71669bf6159d469"]}]

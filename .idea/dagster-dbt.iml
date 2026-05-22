@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module external.system.id="pyproject.toml" type="PYTHON_MODULE" version="4">
+  <component name="NewModuleRootManager">
+    <content url="file://$MODULE_DIR$/cloned_repos/dagster-io/dagster/python_modules/libraries/dagster-dbt" />
+    <orderEntry type="sourceFolder" forTests="false" />
+    <orderEntry type="module" module-name="dagster-shared" exported="" />
+    <orderEntry type="module" module-name="dagster-dg-cli" exported="" />
+    <orderEntry type="module" module-name="dagster-dg-core" exported="" />
+    <orderEntry type="module" module-name="dagster-pipes" exported="" />
+    <orderEntry type="module" module-name="dagster-cloud-cli" exported="" />
+    <orderEntry type="module" module-name="dagster-rest-resources" exported="" />
+    <orderEntry type="module" module-name="dagster-duckdb" exported="" />
+    <orderEntry type="module" module-name="dagster-duckdb-pandas" exported="" />
+    <orderEntry type="module" module-name="dagster@1" exported="" />
+  </component>
+</module>

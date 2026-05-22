@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VcsDirectoryMappings">
+    <mapping directory="$PROJECT_DIR$" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/cloned_repos/AgentOps-AI/agentops" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/cloned_repos/Drakonis96/dockerstats" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/cloned_repos/Skyscanner/turbolift" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/cloned_repos/actnwit/RhodoniteTS" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/cloned_repos/airbytehq/airbyte" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/cloned_repos/apache/pinot" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/cloned_repos/asgeirtj/system_prompts_leaks" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/cloned_repos/colinhacks/zod" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/cloned_repos/dagster-io/dagster" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/cloned_repos/estruyf/vscode-demo-time" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/cloned_repos/kevinmickey/django-prettyjson" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/cloned_repos/konvajs/react-konva" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/cloned_repos/kortix-ai/suna" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/cloned_repos/kubernetes-sigs/blob-csi-driver" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/cloned_repos/lingodotdev/lingo.dev" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/cloned_repos/mendableai/fire-enrich" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/cloned_repos/microsoft/azure-devops-mcp" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/cloned_repos/microsoft/finops-toolkit" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/cloned_repos/openai/codex" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/cloned_repos/pterm/pterm" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/cloned_repos/retrage/svc-hook" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/cloned_repos/robinp7720/Oblecto" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/cloned_repos/root-gg/plik" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/cloned_repos/samayo/country-json" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/cloned_repos/secretlint/secretlint" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/cloned_repos/stanford-crfm/levanter" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/cloned_repos/sunbeam-labs/sunbeam" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/cloned_repos/team-mirai/policy" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/cloned_repos/wieslawsoltes/Dock" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/cloned_repos/wieslawsoltes/Svg.Skia" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/pyszz_v2" vcs="Git" />
+  </component>
+</project>

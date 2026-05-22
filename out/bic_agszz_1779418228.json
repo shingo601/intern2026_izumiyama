@@ -1,0 +1,1 @@
+[{"fix_commit_hash": "c3c3f58f10b0fa8b35a98de5f9a82964ccb0dc79", "repo_name": "team-mirai/policy", "bug_lines": [{"file_path": "02_\u653f\u7b56\u30a4\u30f3\u30c7\u30c3\u30af\u30b9.md", "line_number": 1}], "inducing_commit_hash": []}]

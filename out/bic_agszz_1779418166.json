@@ -1,0 +1,1 @@
+[{"fix_commit_hash": "ded5939c4cc19d807b70571e86f4c1d3996f1020", "repo_name": "samayo/country-json", "bug_lines": [{"file_path": "README.md", "line_number": 1}], "inducing_commit_hash": ["276a62013c82aad87ee89169a0db92f30a02f47d"]}]

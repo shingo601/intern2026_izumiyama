@@ -1,0 +1,1 @@
+[{"fix_commit_hash": "7788f9bb5e9805aacc262f0430cafe8274787a96", "repo_name": "wieslawsoltes/Dock", "bug_lines": [{"file_path": "docs/dock-debug-overlay.md", "line_number": 1}], "inducing_commit_hash": ["ee6dbe39dc07611456d121265263289ab6b214b8"]}]

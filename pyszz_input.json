@@ -1,0 +1,472 @@
+[
+  {
+    "fix_commit_hash": "46a6105bc353ab7b90abe59c352870dd165ffce6",
+    "repo_name": "kubernetes-sigs/blob-csi-driver",
+    "bug_lines": [
+      {
+        "file_path": "pkg/blobfuse-proxy/init.sh",
+        "line_number": 1
+      }
+    ]
+  },
+  {
+    "fix_commit_hash": "10bf139874f019d53f2d2280eccf7bb982bc4147",
+    "repo_name": "microsoft/finops-toolkit",
+    "bug_lines": [
+      {
+        "file_path": "src/templates/finops-hub/modules/dataFactory.bicep",
+        "line_number": 1
+      }
+    ]
+  },
+  {
+    "fix_commit_hash": "0cac99648589c5be76261028371f647011176e0a",
+    "repo_name": "microsoft/finops-toolkit",
+    "bug_lines": [
+      {
+        "file_path": "src/templates/finops-hub/modules/scripts/IngestionSetup.kql",
+        "line_number": 1
+      }
+    ]
+  },
+  {
+    "fix_commit_hash": "6fc40646d8fbaccb9b93dc219cd06fc22bbbbc6d",
+    "repo_name": "microsoft/azure-devops-mcp",
+    "bug_lines": [
+      {
+        "file_path": "src/version.ts",
+        "line_number": 1
+      }
+    ]
+  },
+  {
+    "fix_commit_hash": "5f705bd493610b4c1a288bfd07dbabc2bd251d57",
+    "repo_name": "wieslawsoltes/Dock",
+    "bug_lines": [
+      {
+        "file_path": "src/Dock.Avalonia/Diagnostics/DockDebugOverlayManager.cs",
+        "line_number": 1
+      }
+    ]
+  },
+  {
+    "fix_commit_hash": "05e07a86746366ee64401f135fa4f7144e2bc74f",
+    "repo_name": "colinhacks/zod",
+    "bug_lines": [
+      {
+        "file_path": "packages/docs/content/packages/mini.mdx",
+        "line_number": 1
+      }
+    ]
+  },
+  {
+    "fix_commit_hash": "746cd58a681523051a94d7c525241e5d1dcdd10f",
+    "repo_name": "asgeirtj/system_prompts_leaks",
+    "bug_lines": [
+      {
+        "file_path": "claude-3.7-sonnet-2025-05-11.xml",
+        "line_number": 1
+      }
+    ]
+  },
+  {
+    "fix_commit_hash": "3932db80dcf009f77f586d306d9483291c9b9e43",
+    "repo_name": "stanford-crfm/levanter",
+    "bug_lines": [
+      {
+        "file_path": ".github/workflows/gpt2_small_itest.yaml",
+        "line_number": 1
+      }
+    ]
+  },
+  {
+    "fix_commit_hash": "ec8fbeae4e6884e11afc1771d8919b404672f0e5",
+    "repo_name": "Drakonis96/dockerstats",
+    "bug_lines": [
+      {
+        "file_path": "README.md",
+        "line_number": 1
+      }
+    ]
+  },
+  {
+    "fix_commit_hash": "8ee8d2337c1b6f1a369965f0db38ad636373e963",
+    "repo_name": "actnwit/RhodoniteTS",
+    "bug_lines": [
+      {
+        "file_path": "src/foundation/system/InputManager.ts",
+        "line_number": 1
+      }
+    ]
+  },
+  {
+    "fix_commit_hash": "371184cc5583030eb8907e68ab328f6000d2351d",
+    "repo_name": "apache/pinot",
+    "bug_lines": [
+      {
+        "file_path": "pinot-core/src/main/java/org/apache/pinot/core/data/manager/realtime/RealtimeSegmentDataManager.java",
+        "line_number": 1
+      }
+    ]
+  },
+  {
+    "fix_commit_hash": "24bf6fc8217d2ce4038cbda2313fb0935d784067",
+    "repo_name": "retrage/svc-hook",
+    "bug_lines": [
+      {
+        "file_path": "main.c",
+        "line_number": 1
+      }
+    ]
+  },
+  {
+    "fix_commit_hash": "f19d004b79a8f7c1a5d2be5cc9dda0025df0687e",
+    "repo_name": "dagster-io/dagster",
+    "bug_lines": [
+      {
+        "file_path": "helm/dagster/templates/configmap-instance.yaml",
+        "line_number": 1
+      }
+    ]
+  },
+  {
+    "fix_commit_hash": "2778b63503adf943127fb51f17bc8b92862f73eb",
+    "repo_name": "pterm/pterm",
+    "bug_lines": [
+      {
+        "file_path": "interactive_continue_printer.go",
+        "line_number": 1
+      }
+    ]
+  },
+  {
+    "fix_commit_hash": "4c3d2558f78cc079883f2b176f7320749f6506a9",
+    "repo_name": "pterm/pterm",
+    "bug_lines": [
+      {
+        "file_path": "slog_handler.go",
+        "line_number": 1
+      }
+    ]
+  },
+  {
+    "fix_commit_hash": "a5c53d658541ecd1150ca04b0b8405e8c67f29be",
+    "repo_name": "root-gg/plik",
+    "bug_lines": [
+      {
+        "file_path": "server/common/utils.go",
+        "line_number": 1
+      }
+    ]
+  },
+  {
+    "fix_commit_hash": "7788f9bb5e9805aacc262f0430cafe8274787a96",
+    "repo_name": "wieslawsoltes/Dock",
+    "bug_lines": [
+      {
+        "file_path": "docs/dock-debug-overlay.md",
+        "line_number": 1
+      }
+    ]
+  },
+  {
+    "fix_commit_hash": "1d328a34432cb9124f719e38be2e02fa6c856441",
+    "repo_name": "wieslawsoltes/Svg.Skia",
+    "bug_lines": [
+      {
+        "file_path": "tests/Svg.Skia.UnitTests/HitTestTests.cs",
+        "line_number": 1
+      }
+    ]
+  },
+  {
+    "fix_commit_hash": "ded5939c4cc19d807b70571e86f4c1d3996f1020",
+    "repo_name": "samayo/country-json",
+    "bug_lines": [
+      {
+        "file_path": "README.md",
+        "line_number": 1
+      }
+    ]
+  },
+  {
+    "fix_commit_hash": "c63102eb02d07a70ee01f406ab76ee792478a9ff",
+    "repo_name": "Skyscanner/turbolift",
+    "bug_lines": [
+      {
+        "file_path": "README.md",
+        "line_number": 1
+      }
+    ]
+  },
+  {
+    "fix_commit_hash": "d3e4912c8157836a0ebfd69fcb3c7c0916e4a431",
+    "repo_name": "mendableai/fire-enrich",
+    "bug_lines": [
+      {
+        "file_path": "README.md",
+        "line_number": 1
+      }
+    ]
+  },
+  {
+    "fix_commit_hash": "b3294188d808bae33e9c0d0764ecbe5ddef1a1db",
+    "repo_name": "kevinmickey/django-prettyjson",
+    "bug_lines": [
+      {
+        "file_path": "README.md",
+        "line_number": 1
+      }
+    ]
+  },
+  {
+    "fix_commit_hash": "ad14f3ab5b8152319ec4adc65c86fe47ee8f18bc",
+    "repo_name": "estruyf/vscode-demo-time",
+    "bug_lines": [
+      {
+        "file_path": "README.md",
+        "line_number": 1
+      }
+    ]
+  },
+  {
+    "fix_commit_hash": "22ce4b5178aafc01d5ac147cd57686356a6b4438",
+    "repo_name": "robinp7720/Oblecto",
+    "bug_lines": [
+      {
+        "file_path": "src/lib/indexers/series/identifiers/TvdbEpisodeIdentifier.js",
+        "line_number": 1
+      }
+    ]
+  },
+  {
+    "fix_commit_hash": "c46c53efaa7e5aadcd42580d04c740d7e7ec5e36",
+    "repo_name": "openai/codex",
+    "bug_lines": [
+      {
+        "file_path": ".github/workflows/cla.yml",
+        "line_number": 1
+      }
+    ]
+  },
+  {
+    "fix_commit_hash": "026a17eb94e96b02b14dd0beb587d86a868330c9",
+    "repo_name": "sunbeam-labs/sunbeam",
+    "bug_lines": [
+      {
+        "file_path": ".github/workflows/integration-tests.yml",
+        "line_number": 1
+      }
+    ]
+  },
+  {
+    "fix_commit_hash": "2d9a114f9d01ff1195ad43ac0880a7ae0a75d31b",
+    "repo_name": "konvajs/react-konva",
+    "bug_lines": [
+      {
+        "file_path": "package.json",
+        "line_number": 1
+      }
+    ]
+  },
+  {
+    "fix_commit_hash": "92bf1f1802d256c0c9ad78b21bd1fe1eeea6bae7",
+    "repo_name": "stanford-crfm/levanter",
+    "bug_lines": [
+      {
+        "file_path": "src/levanter/layers/attention.py",
+        "line_number": 1
+      }
+    ]
+  },
+  {
+    "fix_commit_hash": "9e1e3c28e30b07a97e2b77117d370426552daf6f",
+    "repo_name": "dagster-io/dagster",
+    "bug_lines": [
+      {
+        "file_path": "js_modules/dagster-ui/packages/ui-core/src/launchpad/RunPreview.tsx",
+        "line_number": 1
+      }
+    ]
+  },
+  {
+    "fix_commit_hash": "05e32b7367ef71dca323098de76292df91cbf943",
+    "repo_name": "estruyf/vscode-demo-time",
+    "bug_lines": [
+      {
+        "file_path": "src/utils/writeText.ts",
+        "line_number": 1
+      }
+    ]
+  },
+  {
+    "fix_commit_hash": "c345343a219d0e29491931a49bc7004e24330fb0",
+    "repo_name": "wieslawsoltes/Svg.Skia",
+    "bug_lines": [
+      {
+        "file_path": "src/Svg.Model/Services/FilterEffectsService.cs",
+        "line_number": 1
+      }
+    ]
+  },
+  {
+    "fix_commit_hash": "ad74e13659e4af886080ce380333e52969b1c8da",
+    "repo_name": "wieslawsoltes/Svg.Skia",
+    "bug_lines": [
+      {
+        "file_path": "src/Svg.Model/SvgFilterContext.cs",
+        "line_number": 1
+      }
+    ]
+  },
+  {
+    "fix_commit_hash": "9d06d19acea4a7a82bd0c3536f354896483e8367",
+    "repo_name": "wieslawsoltes/Svg.Skia",
+    "bug_lines": [
+      {
+        "file_path": "src/Svg.Model/Services/TransformsService.cs",
+        "line_number": 1
+      }
+    ]
+  },
+  {
+    "fix_commit_hash": "0b19074be443ff8b1d67f753b4c34a5c843d8984",
+    "repo_name": "dagster-io/dagster",
+    "bug_lines": [
+      {
+        "file_path": "python_modules/libraries/dagster-shared/dagster_shared/utils/__init__.py",
+        "line_number": 1
+      }
+    ]
+  },
+  {
+    "fix_commit_hash": "e4bf57b4e2f2b85d0c25943ed1a15beeb5b54cc0",
+    "repo_name": "retrage/svc-hook",
+    "bug_lines": [
+      {
+        "file_path": "README.md",
+        "line_number": 1
+      }
+    ]
+  },
+  {
+    "fix_commit_hash": "4ae597307a990982f5e08f80f28804c3e981ce03",
+    "repo_name": "AgentOps-AI/agentops",
+    "bug_lines": [
+      {
+        "file_path": "docs/v2/introduction.mdx",
+        "line_number": 1
+      }
+    ]
+  },
+  {
+    "fix_commit_hash": "f5d84f56a4e40a83d832479be1bf55a8c22933f3",
+    "repo_name": "kortix-ai/suna",
+    "bug_lines": [
+      {
+        "file_path": "frontend/src/app/auth/page.tsx",
+        "line_number": 1
+      }
+    ]
+  },
+  {
+    "fix_commit_hash": "74d3a0cc3a1bc73a7af0e20118673dd30fa203a1",
+    "repo_name": "airbytehq/airbyte",
+    "bug_lines": [
+      {
+        "file_path": "docs/integrations/destinations/google-sheets.md",
+        "line_number": 1
+      }
+    ]
+  },
+  {
+    "fix_commit_hash": "e03bd9e513def0c4f5855c3abc19dcef731ec7a8",
+    "repo_name": "airbytehq/airbyte",
+    "bug_lines": [
+      {
+        "file_path": "docs/platform/connector-development/connector-builder-ui/incremental-sync.md",
+        "line_number": 1
+      }
+    ]
+  },
+  {
+    "fix_commit_hash": "51b08d9ab3ef834ecc75aab62d1bc0b411f472cf",
+    "repo_name": "team-mirai/policy",
+    "bug_lines": [
+      {
+        "file_path": "02_\u653f\u7b56\u30a4\u30f3\u30c7\u30c3\u30af\u30b9.md",
+        "line_number": 1
+      }
+    ]
+  },
+  {
+    "fix_commit_hash": "99e941298be96664829f8d34010f164a22dea180",
+    "repo_name": "lingodotdev/lingo.dev",
+    "bug_lines": [
+      {
+        "file_path": ".github/workflows/publish-php-sdk.yml",
+        "line_number": 1
+      }
+    ]
+  },
+  {
+    "fix_commit_hash": "776d969a605838a4d5f7c786b0c20fa1a32b3e17",
+    "repo_name": "lingodotdev/lingo.dev",
+    "bug_lines": [
+      {
+        "file_path": "php/sdk/tests/LingoDotDevEngineTest.php",
+        "line_number": 1
+      }
+    ]
+  },
+  {
+    "fix_commit_hash": "46f976457ef663e3300551715a7f56872c28ec3d",
+    "repo_name": "secretlint/secretlint",
+    "bug_lines": [
+      {
+        "file_path": "packages/@secretlint/secretlint-rule-privatekey/src/index.ts",
+        "line_number": 1
+      }
+    ]
+  },
+  {
+    "fix_commit_hash": "758387b02ef33388023251f6648b005124dc6ac4",
+    "repo_name": "lingodotdev/lingo.dev",
+    "bug_lines": [
+      {
+        "file_path": "packages/cli/src/cli/cmd/ci/flows/pull-request.ts",
+        "line_number": 1
+      }
+    ]
+  },
+  {
+    "fix_commit_hash": "2d81305f4891588daaedd08dc37ee2e3e5e33b02",
+    "repo_name": "team-mirai/policy",
+    "bug_lines": [
+      {
+        "file_path": "02_\u653f\u7b56\u30a4\u30f3\u30c7\u30c3\u30af\u30b9.md",
+        "line_number": 1
+      }
+    ]
+  },
+  {
+    "fix_commit_hash": "c3c3f58f10b0fa8b35a98de5f9a82964ccb0dc79",
+    "repo_name": "team-mirai/policy",
+    "bug_lines": [
+      {
+        "file_path": "02_\u653f\u7b56\u30a4\u30f3\u30c7\u30c3\u30af\u30b9.md",
+        "line_number": 1
+      }
+    ]
+  },
+  {
+    "fix_commit_hash": "ad2dd538dd026e7bec6b7158606868943204ff1e",
+    "repo_name": "airbytehq/airbyte",
+    "bug_lines": [
+      {
+        "file_path": "airbyte-integrations/bases/connector-acceptance-test/connector_acceptance_test/utils/asserts.py",
+        "line_number": 1
+      }
+    ]
+  }
+]

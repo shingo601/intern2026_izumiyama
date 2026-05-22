@@ -1,0 +1,1 @@
+[{"fix_commit_hash": "e4bf57b4e2f2b85d0c25943ed1a15beeb5b54cc0", "repo_name": "retrage/svc-hook", "bug_lines": [{"file_path": "README.md", "line_number": 1}], "inducing_commit_hash": ["fa059c9ed0a393b45dfbdb01baaacdc71bce7bf8"]}]

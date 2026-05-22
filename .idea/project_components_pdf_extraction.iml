@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module external.system.id="pyproject.toml" type="PYTHON_MODULE" version="4">
+  <component name="NewModuleRootManager">
+    <content url="file://$MODULE_DIR$/cloned_repos/dagster-io/dagster/examples/docs_projects/project_components_pdf_extraction" />
+    <orderEntry type="sourceFolder" forTests="false" />
+    <orderEntry type="module" module-name="dagster-dg-cli" exported="" />
+    <orderEntry type="module" module-name="dagster-gcp-pandas" exported="" />
+    <orderEntry type="module" module-name="dagster-sling" exported="" />
+    <orderEntry type="module" module-name="dagster-test" exported="" />
+    <orderEntry type="module" module-name="dagstermill" exported="" />
+    <orderEntry type="module" module-name="dagster-celery-k8s" exported="" />
+    <orderEntry type="module" module-name="dagster-deltalake-pandas" exported="" />
+    <orderEntry type="module" module-name="dagster@1" exported="" />
+    <orderEntry type="module" module-name="dagster-dask" exported="" />
+    <orderEntry type="module" module-name="dagster-mysql" exported="" />
+    <orderEntry type="module" module-name="dagster-twilio" exported="" />
+    <orderEntry type="module" module-name="dagster-k8s" exported="" />
+    <orderEntry type="module" module-name="dagster-cloud-cli" exported="" />
+    <orderEntry type="module" module-name="dagster-dlt" exported="" />
+    <orderEntry type="module" module-name="dagster-pagerduty" exported="" />
+    <orderEntry type="module" module-name="dagster-airbyte" exported="" />
+    <orderEntry type="module" module-name="dagster-msteams" exported="" />
+    <orderEntry type="module" module-name="dagster-spark" exported="" />
+    <orderEntry type="module" module-name="dagster-postgres" exported="" />
+    <orderEntry type="module" module-name="dagster-databricks" exported="" />
+    <orderEntry type="module" module-name="dagster-dbt" exported="" />
+    <orderEntry type="module" module-name="dagster-gcp-pyspark" exported="" />
+    <orderEntry type="module" module-name="dagster-ge" exported="" />
+    <orderEntry type="module" module-name="dagster-papertrail" exported="" />
+    <orderEntry type="module" module-name="dagster-census" exported="" />
+    <orderEntry type="module" module-name="dagster-deltalake-polars" exported="" />
+    <orderEntry type="module" module-name="dagster-airlift" exported="" />
+    <orderEntry type="module" module-name="dagster-datadog" exported="" />
+    <orderEntry type="module" module-name="dagster-duckdb-pyspark" exported="" />
+    <orderEntry type="module" module-name="dagster-prometheus" exported="" />
+    <orderEntry type="module" module-name="dagster-github" exported="" />
+    <orderEntry type="module" module-name="dagster_looker" exported="" />
+    <orderEntry type="module" module-name="dagster-openai" exported="" />
+    <orderEntry type="module" module-name="dagster-fivetran" exported="" />
+    <orderEntry type="module" module-name="dagster-celery" exported="" />
+    <orderEntry type="module" module-name="dagster-pandas" exported="" />
+    <orderEntry type="module" module-name="dagster-docker" exported="" />
+    <orderEntry type="module" module-name="dagster-mlflow" exported="" />
+    <orderEntry type="module" module-name="dagster-wandb" exported="" />
+    <orderEntry type="module" module-name="dagster-duckdb" exported="" />
+    <orderEntry type="module" module-name="dagster-duckdb-pandas" exported="" />
+    <orderEntry type="module" module-name="dagster-airflow" exported="" />
+    <orderEntry type="module" module-name="dagster_tableau" exported="" />
+    <orderEntry type="module" module-name="dagster-shared" exported="" />
+    <orderEntry type="module" module-name="dagster-managed-elements" exported="" />
+    <orderEntry type="module" module-name="dagster-celery-docker" exported="" />
+    <orderEntry type="module" module-name="dagster-pipes" exported="" />
+    <orderEntry type="module" module-name="dagster-pyspark" exported="" />
+    <orderEntry type="module" module-name="dagster-graphql" exported="" />
+    <orderEntry type="module" module-name="dagster_powerbi" exported="" />
+    <orderEntry type="module" module-name="dagster-snowflake-pandas" exported="" />
+    <orderEntry type="module" module-name="dagster_sigma" exported="" />
+    <orderEntry type="module" module-name="dagster-azure" exported="" />
+    <orderEntry type="module" module-name="dagster-duckdb-polars" exported="" />
+    <orderEntry type="module" module-name="dagster-datahub" exported="" />
+    <orderEntry type="module" module-name="dagster-aws" exported="" />
+    <orderEntry type="module" module-name="dagster-webserver" exported="" />
+    <orderEntry type="module" module-name="dagster-slack" exported="" />
+    <orderEntry type="module" module-name="dagster-snowflake" exported="" />
+    <orderEntry type="module" module-name="dagster-pandera" exported="" />
+    <orderEntry type="module" module-name="dagster-ssh" exported="" />
+    <orderEntry type="module" module-name="dagster-dg-core" exported="" />
+    <orderEntry type="module" module-name="dagster-snowflake-pyspark" exported="" />
+    <orderEntry type="module" module-name="dagster-gcp" exported="" />
+    <orderEntry type="module" module-name="dagster-deltalake" exported="" />
+  </component>
+</module>

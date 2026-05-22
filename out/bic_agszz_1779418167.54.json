@@ -1,0 +1,1 @@
+[{"fix_commit_hash": "b3294188d808bae33e9c0d0764ecbe5ddef1a1db", "repo_name": "kevinmickey/django-prettyjson", "bug_lines": [{"file_path": "README.md", "line_number": 1}], "inducing_commit_hash": ["051b720e85714140b0bb3f08ff3d65ff54ca6f83"]}]

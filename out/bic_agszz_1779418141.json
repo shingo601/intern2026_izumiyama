@@ -1,0 +1,1 @@
+[{"fix_commit_hash": "24bf6fc8217d2ce4038cbda2313fb0935d784067", "repo_name": "retrage/svc-hook", "bug_lines": [{"file_path": "main.c", "line_number": 1}], "inducing_commit_hash": ["f58fb9c0f0c0634117562250a100c05c69bc93e6"]}]

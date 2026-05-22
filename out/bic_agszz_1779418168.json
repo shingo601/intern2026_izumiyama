@@ -1,0 +1,1 @@
+[{"fix_commit_hash": "ad14f3ab5b8152319ec4adc65c86fe47ee8f18bc", "repo_name": "estruyf/vscode-demo-time", "bug_lines": [{"file_path": "README.md", "line_number": 1}], "inducing_commit_hash": ["6433653111b4fb3c72b647bd4f7b7876b80dbe3e"]}]

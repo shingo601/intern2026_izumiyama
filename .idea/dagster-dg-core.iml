@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module external.system.id="pyproject.toml" type="PYTHON_MODULE" version="4">
+  <component name="NewModuleRootManager">
+    <content url="file://$MODULE_DIR$/cloned_repos/dagster-io/dagster/python_modules/libraries/dagster-dg-core" />
+    <orderEntry type="sourceFolder" forTests="false" />
+    <orderEntry type="module" module-name="dagster-shared" exported="" />
+    <orderEntry type="module" module-name="dagster-dg-cli" exported="" />
+    <orderEntry type="module" module-name="dagster-k8s" exported="" />
+    <orderEntry type="module" module-name="dagster-pipes" exported="" />
+    <orderEntry type="module" module-name="dagster-cloud-cli" exported="" />
+    <orderEntry type="module" module-name="dagster-graphql" exported="" />
+    <orderEntry type="module" module-name="dagster-rest-resources" exported="" />
+    <orderEntry type="module" module-name="dagster-docker" exported="" />
+    <orderEntry type="module" module-name="create-dagster" exported="" />
+    <orderEntry type="module" module-name="dagster-test" exported="" />
+    <orderEntry type="module" module-name="dagster-aws" exported="" />
+    <orderEntry type="module" module-name="dagster@1" exported="" />
+  </component>
+</module>

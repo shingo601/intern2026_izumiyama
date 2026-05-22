@@ -1,0 +1,1 @@
+[{"fix_commit_hash": "026a17eb94e96b02b14dd0beb587d86a868330c9", "repo_name": "sunbeam-labs/sunbeam", "bug_lines": [{"file_path": ".github/workflows/integration-tests.yml", "line_number": 1}], "inducing_commit_hash": ["05f5b9bca23f21839bc69ae860e4264301bc1d7d"]}]

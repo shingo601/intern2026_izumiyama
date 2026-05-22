@@ -1,0 +1,1 @@
+[{"fix_commit_hash": "2d9a114f9d01ff1195ad43ac0880a7ae0a75d31b", "repo_name": "konvajs/react-konva", "bug_lines": [{"file_path": "package.json", "line_number": 1}], "inducing_commit_hash": ["fe34b5adcbad2755d9a77d500770c231efb68547"]}]

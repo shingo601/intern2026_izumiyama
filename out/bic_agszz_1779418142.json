@@ -1,0 +1,1 @@
+[{"fix_commit_hash": "f19d004b79a8f7c1a5d2be5cc9dda0025df0687e", "repo_name": "dagster-io/dagster", "bug_lines": [{"file_path": "helm/dagster/templates/configmap-instance.yaml", "line_number": 1}], "inducing_commit_hash": ["56fa9844e1b53adf5523fe08059ac564e7bddf02"]}]

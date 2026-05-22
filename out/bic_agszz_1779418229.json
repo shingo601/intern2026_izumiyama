@@ -1,0 +1,1 @@
+[{"fix_commit_hash": "ad2dd538dd026e7bec6b7158606868943204ff1e", "repo_name": "airbytehq/airbyte", "bug_lines": [{"file_path": "airbyte-integrations/bases/connector-acceptance-test/connector_acceptance_test/utils/asserts.py", "line_number": 1}], "inducing_commit_hash": ["caa4dc823ee3ac79c218502adcd1202b5f99e653"]}]

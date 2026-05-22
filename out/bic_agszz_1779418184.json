@@ -1,0 +1,1 @@
+[{"fix_commit_hash": "05e32b7367ef71dca323098de76292df91cbf943", "repo_name": "estruyf/vscode-demo-time", "bug_lines": [{"file_path": "src/utils/writeText.ts", "line_number": 1}], "inducing_commit_hash": ["bb3bfa27948f7c6b047cbedb88238dca403ff1f9"]}]

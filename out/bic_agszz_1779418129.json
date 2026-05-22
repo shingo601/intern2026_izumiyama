@@ -1,0 +1,1 @@
+[{"fix_commit_hash": "5f705bd493610b4c1a288bfd07dbabc2bd251d57", "repo_name": "wieslawsoltes/Dock", "bug_lines": [{"file_path": "src/Dock.Avalonia/Diagnostics/DockDebugOverlayManager.cs", "line_number": 1}], "inducing_commit_hash": ["f6f31277add02bfc0cef3a22535d272e24f7f00f"]}]
